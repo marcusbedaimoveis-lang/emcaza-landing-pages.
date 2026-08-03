@@ -1,1 +1,1 @@
-# emcaza-landing-pages.
+# emcaza-landing-pages
